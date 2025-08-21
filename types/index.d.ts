@@ -1,0 +1,1 @@
+// <refrences path="./elementGetter.d.ts" />
